@@ -42,8 +42,8 @@ Output: [[1,4],[2,5],[3,6]]
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.7 MB (beats 73.55%)  
-**Submitted:** 2026-12-22T09:56:44.984Z  
+**Memory:** 19.8 MB (beats 43.84%)  
+**Submitted:** 2026-12-22T09:57:11.971Z  
 
 ```py
 class Solution:
@@ -51,7 +51,6 @@ class Solution:
         rows = len(matrix)
         cols = len(matrix[0])
         
-        # Initialize a cols x rows matrix
         result = [[0] * rows for _ in range(cols)]
         
         for i in range(rows):
